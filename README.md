@@ -5,7 +5,25 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/wmoore012/sql_safe/blob/main/LICENSE)
 
-SQL injection prevention and safe query execution with zero-trust security
+> **Sleep safe knowing Bobby Tables can't hurt you.**
+
+SQL injection prevention and safe query execution with zero-trust security.
+
+**Repo:** https://github.com/wmoore012/sql-safe
+
+## 🙋‍♂️ Why I Built It
+
+I'm Wilton Moore, a Grammy-nominated producer and audio engineer who lives in the terminal. I built **CatalogLAB** because I know how messy the music business really is. It's a tool that helps producers, songwriters, and musicians find opportunities and answer the big question they always have: *"What do I do next?"*
+
+
+
+## 🖥️ See It In Action
+
+![SQL Injection Guard](../../docs/Images/SQL%20INJECTION%20GUARD.png)
+
+
+
+👉 **See it in action:** [perdaycatalog.com](https://perdaycatalog.com)
 
 ## 🚀 Performance Highlights
 
@@ -143,4 +161,4 @@ Built by Wilton Moore at Perday Labs for production use. This module demonstrate
 
 ---
 
-**Ready for production use** • **Enterprise-grade quality** • **Open source**
+**Ready for production use** • **Production-ready quality** • **Open source**
